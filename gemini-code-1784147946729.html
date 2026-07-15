@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColinaHome | Casas Prefabricadas Sismorresistentes y Accesibles</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        .bg-dark-blue { background-color: #0f172a; }
+        .text-dark-blue { color: #0f172a; }
+        .btn-gradient { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); transition: all 0.3s ease; }
+        .btn-gradient:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+        .glass-card { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        .hover-scale { transition: transform 0.3s ease; }
+        .hover-scale:hover { transform: scale(1.05); }
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+        .whatsapp-float { position: fixed; bottom: 30px; right: 30px; background-color: #25d366; color: white; width: 60px; height: 60px; border-radius: 50px; display: flex; align-items: center; justify-content: center; font-size: 30px; box-shadow: 2px 2px 10px rgba(0,0,0,0.2); z-index: 1000; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Barra de Navegación -->
+    <header class="fixed w-full z-50 bg-white shadow-md">
+        <div class="bg-dark-blue text-white py-2 px-6 text-sm flex justify-between items-center md:px-20">
+            <span><i class="fas fa-phone-alt mr-2"></i> +56 9 8471 0929</span>
+            <span class="hidden md:block">Casas sismorresistentes con los mejores precios del mercado</span>
+        </div>
+        <nav class="flex items-center justify-between px-6 py-4 md:px-20">
+            <div class="text-2xl font-bold tracking-tighter text-dark-blue">
+                Colina<span class="text-blue-600">Home</span>
+            </div>
+            
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="#inicio" class="hover:text-blue-600">Inicio</a></li>
+                <li><a href="#nosotros" class="hover:text-blue-600">Nosotros</a></li>
+                <li><a href="#modelos" class="hover:text-blue-600">Modelos</a></li>
+                <li><a href="#materiales" class="hover:text-blue-600">Materiales</a></li>
+                <li><a href="#contacto" class="hover:text-blue-600">Contacto</a></li>
+            </ul>
+
+            <a href="#contacto" class="btn-gradient text-white px-6 py-2 rounded-md hidden md:block">Presupuesto Gratis</a>
+            
+            <!-- Mobile Menu Icon -->
+            <button class="md:hidden text-2xl" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden bg-white w-full border-t flex flex-col p-4 space-y-4 md:hidden">
+            <a href="#inicio" class="block py-2">Inicio</a>
+            <a href="#nosotros" class="block py-2">Nosotros</a>
+            <a href="#modelos" class="block py-2">Modelos</a>
+            <a href="#materiales" class="block py-2">Materiales</a>
+            <a href="#contacto" class="block py-2">Contacto</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative h-screen flex items-center justify-center pt-20">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" class="w-full h-full object-cover" alt="Casa Moderna">
+            <div class="absolute inset-0 bg-black opacity-50"></div>
+        </div>
+        
+        <div class="relative z-10 text-center text-white px-6 max-w-4xl">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">¡Cumple el sueño de tu casa propia en Chile!</h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-200">En ColinaHome te ayudamos a construir un hogar seguro para tu familia. Te ofrecemos casas prefabricadas de alta resistencia sísmica, con financiamiento accesible y las opciones económicas que estabas buscando.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#contacto" class="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-md font-semibold transition">Cotizar con un Asesor</a>
+                <a href="#modelos" class="bg-white text-dark-blue px-8 py-3 rounded-md font-semibold hover:bg-gray-100 transition">Modelos Disponibles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros & Valores -->
+    <section id="nosotros" class="py-20 px-6 md:px-20 bg-white">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold text-dark-blue mb-6">Tu estabilidad y la seguridad de tu familia son nuestra prioridad</h2>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    Sabemos el esfuerzo que hay detrás de querer establecerse y asegurar un techo propio. En ColinaHome nos especializamos en viviendas modulares diseñadas con el sistema Metal-con (acero galvanizado de alta resistencia), garantizando construcciones 100% antisísmicas a precios justos y al alcance de tu presupuesto.
+                </p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="flex items-center space-x-2 text-dark-blue font-semibold">
+                        <i class="fas fa-shield-alt text-blue-600"></i> <span>Máxima Seguridad</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-dark-blue font-semibold">
+                        <i class="fas fa-hand-holding-usd text-blue-600"></i> <span>Precios Accesibles</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-dark-blue font-semibold">
+                        <i class="fas fa-check-circle text-blue-600"></i> <span>Transparencia</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-dark-blue font-semibold">
+                        <i class="fas fa-bolt text-blue-600"></i> <span>Entrega Rápida</span>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-gray-100 p-8 rounded-lg text-center shadow-sm">
+                    <h3 class="text-4xl font-bold text-blue-600 mb-2">10+</h3>
+                    <p class="text-sm text-gray-500 uppercase tracking-widest">Años de Experiencia</p>
+                </div>
+                <div class="bg-dark-blue p-8 rounded-lg text-center shadow-sm text-white">
+                    <h3 class="text-4xl font-bold mb-2">100%</h3>
+                    <p class="text-sm text-gray-300 uppercase tracking-widest">Calidad Certificada</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ventajas -->
+    <section class="py-20 bg-gray-50 px-6 md:px-20">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-dark-blue">Lo que te ofrecemos en ColinaHome</h2>
+            <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-md hover-scale text-center">
+                <i class="fas fa-house-damage text-4xl text-blue-600 mb-4"></i>
+                <h3 class="font-bold mb-2">Estructuras Antisísmicas</h3>
+                <p class="text-gray-500 text-sm">Ingeniería certificada ideal para la geografía sísmica de Chile.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md hover-scale text-center">
+                <i class="fas fa-wallet text-4xl text-blue-600 mb-4"></i>
+                <h3 class="font-bold mb-2">Economía y Ahorro</h3>
+                <p class="text-gray-500 text-sm">Los presupuestos más competitivos y transparentes del mercado.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md hover-scale text-center">
+                <i class="fas fa-bolt text-4xl text-blue-600 mb-4"></i>
+                <h3 class="font-bold mb-2">Instalación Veloz</h3>
+                <p class="text-gray-500 text-sm">Mudarse rápido es posible con nuestro sistema de armado eficiente.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md hover-scale text-center">
+                <i class="fas fa-thermometer-half text-4xl text-blue-600 mb-4"></i>
+                <h3 class="font-bold mb-2">Aislación Térmica</h3>
+                <p class="text-gray-500 text-sm">Protección garantizada tanto para el frío del invierno como para el calor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Materiales -->
+    <section id="materiales" class="py-20 px-6 md:px-20 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Estructura Metal" class="rounded-lg shadow-2xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-dark-blue mb-6">Materiales Resistentes a un Costo Inteligente</h2>
+                    <div class="space-y-4">
+                        <div class="border-l-4 border-blue-600 pl-4">
+                            <h4 class="font-bold">Perfilería de Acero Galvanizado (Metalcon)</h4>
+                            <p class="text-gray-600 text-sm">La base perfecta: sismorresistente, no se deforma, inmune a plagas, termitas y humedad.</p>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-4">
+                            <h4 class="font-bold">Placas de Fibrocemento de Alta Durabilidad</h4>
+                            <p class="text-gray-600 text-sm">Material resistente al fuego e impactos, ideal para la fachada exterior.</p>
+                        </div>
+                        <div class="border-l-4 border-gray-300 pl-4">
+                            <h4 class="font-bold">Interiores Listos para Habitar</h4>
+                            <p class="text-gray-600 text-sm">Distribución óptima pensada para el máximo aprovechamiento del espacio familiar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modelos de Casas -->
+    <section id="modelos" class="py-20 bg-gray-100 px-6 md:px-20">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-dark-blue">Nuestros Modelos Destacados</h2>
+            <p class="text-gray-500 mt-2">La mejor relación precio-calidad para tu próximo hogar</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+            <!-- Modelo 1 -->
+            <div class="bg-white rounded-xl overflow-hidden shadow-lg hover-scale">
+                <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="w-full h-56 object-cover" alt="Modelo Austral">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Modelo Austral</h3>
+                    <div class="flex justify-between text-sm text-gray-500 mb-4">
+                        <span><i class="fas fa-expand-arrows-alt"></i> 64 m²</span>
+                        <span><i class="fas fa-bed"></i> 2 Dorm.</span>
+                        <span><i class="fas fa-bath"></i> 1 Baño</span>
+                    </div>
+                    <p class="text-blue-600 font-bold text-lg mb-4">Desde $24.990.000</p>
+                    <button class="w-full border-2 border-dark-blue py-2 rounded font-bold hover:bg-dark-blue hover:text-white transition">Ver Detalles</button>
+                </div>
+            </div>
+            <!-- Modelo 2 -->
+            <div class="bg-white rounded-xl overflow-hidden shadow-lg hover-scale">
+                <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="w-full h-56 object-cover" alt="Modelo Mediterranea">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Modelo Mediterranea</h3>
+                    <div class="flex justify-between text-sm text-gray-500 mb-4">
+                        <span><i class="fas fa-expand-arrows-alt"></i> 90 m²</span>
+                        <span><i class="fas fa-bed"></i> 3 Dorm.</span>
+                        <span><i class="fas fa-bath"></i> 2 Baños</span>
+                    </div>
+                    <p class="text-blue-600 font-bold text-lg mb-4">Desde $36.500.000</p>
+                    <button class="w-full border-2 border-dark-blue py-2 rounded font-bold hover:bg-dark-blue hover:text-white transition">Ver Detalles</button>
+                </div>
+            </div>
+            <!-- Modelo 3 -->
+            <div class="bg-white rounded-xl overflow-hidden shadow-lg hover-scale">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="w-full h-56 object-cover" alt="Modelo Elite">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Modelo Elite</h3>
+                    <div class="flex justify-between text-sm text-gray-500 mb-4">
+                        <span><i class="fas fa-expand-arrows-alt"></i> 120 m²</span>
+                        <span><i class="fas fa-bed"></i> 4 Dorm.</span>
+                        <span><i class="fas fa-bath"></i> 3 Baños</span>
+                    </div>
+                    <p class="text-blue-600 font-bold text-lg mb-4">Desde $48.200.000</p>
+                    <button class="w-full border-2 border-dark-blue py-2 rounded font-bold hover:bg-dark-blue hover:text-white transition">Ver Detalles</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nuestro Proceso -->
+    <section class="py-20 px-6 bg-dark-blue text-white">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold">Paso a paso hacia tus llaves</h2>
+            <p class="text-gray-400 mt-2">Te acompañamos con total transparencia en cada paso</p>
+        </div>
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-start gap-8">
+            <div class="flex-1 text-center">
+                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 font-bold">1</div>
+                <h4 class="font-bold">Asesoría</h4>
+            </div>
+            <div class="flex-1 text-center">
+                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 font-bold">2</div>
+                <h4 class="font-bold">Presupuesto</h4>
+            </div>
+            <div class="flex-1 text-center">
+                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 font-bold">3</div>
+                <h4 class="font-bold">Fabricación</h4>
+            </div>
+            <div class="flex-1 text-center">
+                <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 font-bold">4</div>
+                <h4 class="font-bold">Armado Seguro</h4>
+            </div>
+            <div class="flex-1 text-center">
+                <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4 font-bold">5</div>
+                <h4 class="font-bold">¡Mudanza!</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 px-6 max-w-3xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-10">Preguntas Frecuentes</h2>
+        <div class="space-y-4">
+            <div class="border rounded-lg overflow-hidden">
+                <button class="w-full text-left p-4 font-bold flex justify-between items-center bg-white" onclick="toggleAccordion(1)">
+                    ¿Las casas soportan los temblores en Chile? <i class="fas fa-chevron-down"></i>
+                </button>
+                <div id="acc-1" class="accordion-content bg-gray-50 px-4 text-gray-600">
+                    <p class="py-4">¡Por supuesto! Nuestras viviendas se construyen bajo estrictos estándares chilenos sismorresistentes, utilizando acero estructural galvanizado que absorbe eficientemente la energía sísmica sin colapsar.</p>
+                </div>
+            </div>
+            <div class="border rounded-lg overflow-hidden">
+                <button class="w-full text-left p-4 font-bold flex justify-between items-center bg-white" onclick="toggleAccordion(2)">
+                    ¿Qué facilidades o planes económicos ofrecen? <i class="fas fa-chevron-down"></i>
+                </button>
+                <div id="acc-2" class="accordion-content bg-gray-50 px-4 text-gray-600">
+                    <p class="py-4">Contamos con opciones modulares altamente accesibles y esquemas de pago programados de acuerdo a la etapa de tu proyecto para que no pongas en riesgo tus ahorros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-20 px-6 md:px-20 bg-gray-100">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold text-dark-blue mb-6">¡Haz tu consulta hoy mismo sin compromiso!</h2>
+                <p class="text-gray-600 mb-8">Escríbenos y cuéntanos tu idea. Un asesor especializado te brindará opciones económicas y adaptadas a tu presupuesto familiar.</p>
+                
+                <div class="space-y-4">
+                    <p class="flex items-center"><i class="fab fa-whatsapp text-green-500 mr-3 text-xl"></i> +56 9 8471 0929</p>
+                    <p class="flex items-center"><i class="far fa-envelope text-blue-600 mr-3 text-xl"></i> Colinaperozoangelaugusto@gmail.com</p>
+                    <a href="https://wa.me/56984710929" target="_blank" class="inline-block bg-green-500 text-white px-8 py-4 rounded-lg font-bold mt-4 shadow-lg hover:bg-green-600 transition">
+                        Chatear directo por WhatsApp
+                    </a>
+                </div>
+            </div>
+            
+            <form class="bg-white p-8 rounded-xl shadow-lg space-y-4">
+                <input type="text" placeholder="Tu Nombre completo" class="w-full p-3 border rounded-md outline-none focus:border-blue-600">
+                <input type="email" placeholder="Correo electrónico" class="w-full p-3 border rounded-md outline-none focus:border-blue-600">
+                <input type="tel" placeholder="Número de Teléfono" class="w-full p-3 border rounded-md outline-none focus:border-blue-600">
+                <select class="w-full p-3 border rounded-md outline-none focus:border-blue-600 text-gray-400">
+                    <option>Selecciona tu región</option>
+                    <option>Región Metropolitana</option>
+                    <option>Valparaíso</option>
+                    <option>Biobío</option>
+                </select>
+                <textarea placeholder="Cuéntanos dónde deseas construir y cuál es tu presupuesto estimado..." rows="4" class="w-full p-3 border rounded-md outline-none focus:border-blue-600"></textarea>
+                <button class="w-full bg-dark-blue text-white py-3 rounded-md font-bold uppercase tracking-wider hover:bg-black transition">Enviar Solicitud</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-blue text-white py-12 px-6 md:px-20 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <div class="text-2xl font-bold tracking-tighter mb-4">
+                    Colina<span class="text-blue-600">Home</span>
+                </div>
+                <p class="text-gray-400">Casas sismorresistentes, modernas, accesibles y con facilidades de entrega.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4">Enlaces rápidos</h4>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li><a href="#inicio" class="hover:text-white">Inicio</a></li>
+                    <li><a href="#nosotros" class="hover:text-white">Nosotros</a></li>
+                    <li><a href="#modelos" class="hover:text-white">Modelos</a></li>
+                    <li><a href="#materiales" class="hover:text-white">Materiales</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4">Contacto Directo</h4>
+                <p class="text-sm text-gray-400 mb-2">+56 9 8471 0929</p>
+                <p class="text-sm text-gray-400">Colinaperozoangelaugusto@gmail.com</p>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-800 text-sm text-gray-500">
+            Copyright © 2026 ColinaHome. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/56984710929" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Toggle mobile menu
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // FAQ Accordion
+        function toggleAccordion(id) {
+            const content = document.getElementById(`acc-${id}`);
+            if (content.style.maxHeight) {
+                content.style.maxHeight = null;
+            } else {
+                content.style.maxHeight = content.scrollHeight + "px";
+            }
+        }
+    </script>
+</body>
+</html>
